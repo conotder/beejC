@@ -1,0 +1,7 @@
+# compiled executable
+*.exe
+*.out
+
+# object files
+*.o
+*.obj
